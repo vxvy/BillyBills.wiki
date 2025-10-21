@@ -1,5 +1,9 @@
 Welcome to the BillyBills wiki!
 
+***
+
+About Spring Batch:
+batch Job is an entity that encapsulates an entire batch process
 
 ***
 
